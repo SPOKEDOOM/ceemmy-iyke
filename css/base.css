@@ -37,6 +37,18 @@ h1, h2, h3, p, figure, dl, dd, ol { margin: 0; }
   outline-offset: 3px;
 }
 
+/* No blue flash when tapping or clicking.
+   The focus ring above still shows when someone moves around with the keyboard. */
+html { -webkit-tap-highlight-color: transparent; }
+:focus:not(:focus-visible) { outline: none; }
+.using-mouse :focus-visible { outline: none; }
+
+/* Clicking cards and buttons doesn't select their text */
+a, button, .service, .chip, .pill, summary, .stack, .contact-card { -webkit-user-select: none; user-select: none; }
+
+/* Selected text uses the brand red instead of the default blue */
+::selection { background: #F8261033; color: inherit; }
+
 /* Hide content visually, keep it for screen readers */
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;

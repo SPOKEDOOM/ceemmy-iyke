@@ -3,6 +3,12 @@
    ========================================================== */
 (function () {
   function start() {
+    // remember whether the visitor is using a mouse/touch or the keyboard,
+    // so focus rings only show for keyboard users
+    var root = document.documentElement;
+    document.addEventListener('pointerdown', function () { root.classList.add('using-mouse'); }, true);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Tab') root.classList.remove('using-mouse'); }, true);
+
     App.scroll.init();
     App.navigation.init();
     App.belief.init();
