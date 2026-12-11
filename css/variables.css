@@ -1,0 +1,57 @@
+/* ==========================================================
+   Design tokens: colours, fonts, spacing and motion.
+   Change a value here and it updates across the whole site.
+   ========================================================== */
+:root {
+  /* Brand colours (taken from the logo) */
+  --red: #F82610;          /* large type and accents */
+  --red-button: #D9220D;   /* buttons with small white text */
+  --red-button-hover: #b81b0a;
+  --red-text: #C81E0D;     /* small red text on light backgrounds */
+  --blue: #0F3784;         /* royal blue */
+  --blue-deep: #071e61;
+
+  /* Neutrals */
+  --ink: #111111;
+  --ink-soft: #161616;
+  --navy: #17213a;
+  --muted: #526078;
+  --grey-700: #555555;
+  --grey-600: #666666;
+  --grey-500: #777777;
+  --grey-300: #c8c8c8;
+  --paper: #F5F5F5;
+  --white: #ffffff;
+  --line: #1111111f;
+  --line-strong: #11111126;
+  --card-line: #d8dfeb;
+
+  /* Fonts */
+  --font-display: 'Inter Tight', Inter, system-ui, sans-serif;
+  --font-body: Inter, Arial, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --content-max: 1040px;
+  --wide-max: 1320px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --section-pad: clamp(40px, 6vw, 60px);
+  --section-pad-bottom: clamp(48px, 8vw, 100px);
+  --radius-sm: 12px;
+  --radius: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --tabs-height: 64px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --ease-in: cubic-bezier(.4, 0, .9, .6);
+}
+
+/* Breakpoints used across the CSS files
+   small phones   < 380px
+   phones         < 600px
+   tablets        600px – 899px
+   laptops        900px – 1199px
+   desktops       ≥ 1200px  (side navigation appears)
+   large screens  ≥ 1600px */
