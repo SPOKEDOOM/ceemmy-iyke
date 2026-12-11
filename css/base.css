@@ -39,12 +39,15 @@ h1, h2, h3, p, figure, dl, dd, ol { margin: 0; }
 
 /* No blue flash when tapping or clicking.
    The focus ring above still shows when someone moves around with the keyboard. */
-html { -webkit-tap-highlight-color: transparent; }
+html,
+*,
+*::before,
+*::after { -webkit-tap-highlight-color: transparent; }
 :focus:not(:focus-visible) { outline: none; }
 .using-mouse :focus-visible { outline: none; }
 
 /* Clicking cards and buttons doesn't select their text */
-a, button, .service, .chip, .pill, summary, .stack, .contact-card { -webkit-user-select: none; user-select: none; }
+a, button, .service, .chip, .pill, summary, .stack, .contact-card, .tabs, .site-menu { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 
 /* Selected text uses the brand red instead of the default blue */
 ::selection { background: #F8261033; color: inherit; }
