@@ -129,6 +129,8 @@
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
+  margin: 0 10px;                     /* inset from the screen edges */
+  border-radius: 0 0 40px 40px;       /* rounded bottom corners */
   min-height: 640px;
   display: flex;
   align-items: flex-end;
