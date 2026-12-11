@@ -7,9 +7,10 @@
 .has-cursor,
 .has-cursor * { cursor: none !important; }
 
-/* keep the normal text cursor inside form fields */
+/* no blinking typing line when clicking text; it only appears in boxes you type in */
+.has-cursor body { caret-color: transparent; }
 .has-cursor input,
-.has-cursor textarea { cursor: text !important; }
+.has-cursor textarea { caret-color: auto; }
 
 .cursor {
   position: fixed;

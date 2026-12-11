@@ -41,8 +41,7 @@ App.cursor = (function () {
       x = e.clientX; y = e.clientY;
       if (!smooth) { cx = x; cy = y; }
       var t = e.target;
-      // hide the dot inside form fields, where the normal text cursor shows
-      dot.classList.toggle('is-hidden', !!(t.closest && t.closest('input, textarea')));
+      dot.classList.remove('is-hidden');
       dot.classList.toggle('is-text', isText(t));
       if (!raf) raf = requestAnimationFrame(draw);
     }, { passive: true });
