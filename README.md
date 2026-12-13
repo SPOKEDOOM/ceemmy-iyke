@@ -16,7 +16,9 @@ After you have your web address, replace `https://www.example.com/` in `index.ht
 
 ```
 index.html          All the page content
+fonts/              Switzer font files and their licence
 css/
+  fonts.css         Loads Switzer from the fonts folder
   variables.css     Colours, fonts, spacing (change the brand here)
   base.css          Reset and text styles
   layout.css        Header, hero, menus, page grid, sections, footer
