@@ -80,7 +80,7 @@ a, button, .service, .chip, .pill, summary, .stack, .contact-card, .tabs, .site-
 .kicker {
   font-family: var(--font-body);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: 2px;
   line-height: 1.5;
   text-transform: uppercase;
@@ -98,14 +98,14 @@ a, button, .service, .chip, .pill, summary, .stack, .contact-card, .tabs, .site-
 
 .h-large {
   font-size: clamp(36px, 4.4vw, 64px);
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1;
   letter-spacing: -.045em;
 }
 
 .h-xlarge {
   font-size: clamp(40px, 5vw, 76px);
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1;
   letter-spacing: -.045em;
   margin: 0 0 clamp(24px, 4vw, 40px);
@@ -121,3 +121,7 @@ a, button, .service, .chip, .pill, summary, .stack, .contact-card, .tabs, .site-
 @media (max-width: 599px) {
   .hide-sm { display: none; }
 }
+
+/* Only Regular (400) and Medium (500) are loaded: never fake a bolder weight */
+html { font-synthesis: none; }
+b, strong, h1, h2, h3, h4, h5, h6, th { font-weight: 500; }

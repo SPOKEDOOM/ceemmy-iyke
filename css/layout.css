@@ -36,7 +36,7 @@
 .brand:hover { color: var(--white); }
 .brand__mark { height: 28px; width: auto; }
 .brand__name {
-  font-weight: 700;
+  font-weight: 500;
   font-size: 11px;
   letter-spacing: .02em;
   line-height: 1.1;
@@ -80,7 +80,7 @@
   color: var(--white);
   text-decoration: none;
   font-size: 18px;
-  font-weight: 600;
+  font-weight: 500;
 }
 .site-menu a:hover { background: #ffffff14; color: var(--white); }
 .site-menu__copy {
@@ -171,7 +171,7 @@
   font-size: clamp(40px, 11vw, 96px);
   line-height: .98;
   letter-spacing: -.045em;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .hero__lead {
@@ -289,7 +289,7 @@
     background: currentColor;
     transition: width .8s ease, height .8s ease;
   }
-  .side-nav a.is-active { color: var(--ink); font-weight: 600; }
+  .side-nav a.is-active { color: var(--ink); font-weight: 500; }
   .side-nav a.is-active .side-nav__dash { width: 18px; height: 2px; }
 }
 
@@ -388,7 +388,7 @@
 .footer__sign { margin-bottom: clamp(36px, 6vw, 64px); color: #999999; }
 .footer__word {
   font-size: clamp(48px, 9.5vw, 140px);
-  font-weight: 700;
+  font-weight: 500;
   line-height: .9;
   letter-spacing: -.06em;
 }
