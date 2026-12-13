@@ -356,6 +356,13 @@
   .believe__pin { top: 90px; padding: 120px 0 100px; }
 }
 
+/* Phones and tablets: no scroll animation, the text simply shows in full */
+@media (max-width: 1199px) {
+  .believe { height: auto; }
+  .believe__pin { position: static; }
+  .believe__text .word { color: var(--ink); transition: none; }
+}
+
 /* ---------- Footer ---------- */
 .footer {
   background: var(--ink);
