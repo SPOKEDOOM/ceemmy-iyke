@@ -23,7 +23,6 @@ App.services = (function () {
     document.getElementById('sheet-num').textContent = s.num;
     document.getElementById('sheet-title').textContent = s.title;
     document.getElementById('sheet-desc').textContent = s.desc;
-    document.getElementById('sheet-items').textContent = s.items;
     document.getElementById('sheet-discuss').href = U.whatsapp('Hello ' + App.CONTACT.business + ', I would like to discuss a ' + s.title.toLowerCase() + ' project.');
 
     var seeAll = document.getElementById('sheet-see-all');

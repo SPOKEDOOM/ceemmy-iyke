@@ -97,8 +97,7 @@
   .sheet__info { gap: 0; }
   .sheet__top { margin-bottom: 30px; }
   .sheet__title { margin: 0 0 16px; }
-  .sheet__desc { margin-bottom: 8px; font-size: 16px; line-height: 1.65; }
-  .sheet__items { margin-bottom: auto; font-size: 14px; }
+  .sheet__desc { margin-bottom: auto; font-size: 16px; line-height: 1.65; }
   .sheet__actions { gap: 12px; padding-top: 22px; }
   .stack-nav { display: none !important; }
 }
