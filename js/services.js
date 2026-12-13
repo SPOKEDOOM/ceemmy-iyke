@@ -29,7 +29,6 @@ App.services = (function () {
     seeAll.hidden = !has;
     seeAll.innerHTML = '';
     seeAll.append('See all ' + works.length + (works.length === 1 ? ' project' : ' projects') + ' ');
-    seeAll.appendChild(U.el('span', null, '→'));
 
     stack.classList.toggle('is-empty', !has);
     stack.querySelector('.stack__empty').textContent = 'New ' + s.title.toLowerCase() + ' work is coming soon. Ask us about your project.';

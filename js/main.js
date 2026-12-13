@@ -11,7 +11,6 @@
 
     App.scroll.init();
     App.navigation.init();
-    App.belief.init();
     App.reveal.init();
     App.services.init();
     App.work.init();

@@ -329,37 +329,12 @@
   .split__aside { position: sticky; top: 110px; }
 }
 
-/* ---------- "What we believe" (pinned while you scroll) ---------- */
-.believe {
-  position: relative;
-  height: 1300px;
-}
-.believe__pin {
-  position: sticky;
-  top: var(--tabs-height);
-  padding: 48px 0 40px;
-}
-.believe__text {
-  font-size: clamp(26px, 3.3vw, 46px);
-  font-weight: 500;
-  line-height: 1.18;
-  letter-spacing: -.03em;
-}
-.believe__text .word {
-  color: var(--grey-300);
-  transition: color .3s ease;
-}
-.believe__text .word.is-on { color: var(--ink); }
-
+/* ---------- "What we believe" (a plain statement, no scroll animation) ---------- */
+.believe { position: relative; }
+.believe__pin { padding: 48px 0 40px; }
+.believe__text { color: var(--ink); }
 @media (min-width: 1200px) {
-  .believe__pin { top: 90px; padding: 120px 0 100px; }
-}
-
-/* Phones and tablets: no scroll animation, the text simply shows in full */
-@media (max-width: 1199px) {
-  .believe { height: auto; }
-  .believe__pin { position: static; }
-  .believe__text .word { color: var(--ink); transition: none; }
+  .believe__pin { padding: 120px 0 100px; }
 }
 
 /* ---------- Footer ---------- */

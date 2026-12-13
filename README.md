@@ -33,7 +33,6 @@ js/
   utils.js          Shared helpers
   scroll.js         Calm scrolling and smooth links to sections
   navigation.js     Phone menu, Copy number, highlighting the current section
-  belief.js         "What we believe" words darkening as you scroll
   reveal.js         Fade-in as blocks scroll into view
   services.js       Service pop-up and swiping between projects
   work.js           "All work" panel and its filters
@@ -53,4 +52,4 @@ images/             All pictures
 ## Screen sizes
 
 The layout adapts from small phones (320px) up to large monitors:
-phones under 600px, tablets 600–899px, laptops 900–1199px, desktops from 1200px (side menu appears).
+phones under 600px, tablets 600–899px, laptops 900–1199px, desktops from 1200px.
