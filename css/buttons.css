@@ -2,8 +2,9 @@
    One button style for the whole site.
    Every button shares the same shape, height, font and size;
    only the colour changes:
-     red     – main actions  (.pill--red, .btn-red, .btn-send)
-     dark    – strong actions on light cards (.btn-dark, .quick-ask__send)
+     red     – the header's "Make an inquiry" (.pill--red)
+     dark    – actions on the page: send buttons, maps, see all
+               (.btn-dark, .btn-send, .btn-red, .quick-ask__send)
      outline – secondary actions (.pill--outline, .link-underline, .sheet__discuss)
      grey    – form choices and filters (.chip), black once picked
      glass   – on the dark header (.pill--glass)
@@ -40,18 +41,18 @@
 }
 
 /* Red */
-.pill--red,
-.btn-red,
-.btn-send { background: var(--red-button); color: var(--white); }
-.pill--red:hover,
-.btn-red:hover,
-.btn-send:hover { background: var(--red-button-hover); color: var(--white); transform: none; }
+.pill--red { background: var(--red-button); color: var(--white); }
+.pill--red:hover { background: var(--red-button-hover); color: var(--white); transform: none; }
 
 /* Dark */
 .btn-dark,
+.btn-red,
+.btn-send,
 .quick-ask__send { background: var(--ink); color: var(--white); }
 .btn-dark:hover,
-.quick-ask__send:hover { background: #000000; color: var(--white); }
+.btn-red:hover,
+.btn-send:hover,
+.quick-ask__send:hover { background: #000000; color: var(--white); transform: none; }
 
 /* Outline (and form choices, which look the same until picked) */
 .pill--outline,
