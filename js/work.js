@@ -15,7 +15,7 @@ App.work = (function () {
     var f = App.FILTERS.filter(function (x) { return x.id === filter; })[0] || App.FILTERS[0];
     var works = App.WORKS.filter(function (w) { return filter === 'all' || w.service === filter; });
 
-    document.getElementById('panel-eyebrow').textContent = f.eyebrow + ' · ' + works.length + (works.length === 1 ? ' PROJECT' : ' PROJECTS');
+    document.getElementById('panel-eyebrow').textContent = f.eyebrow + ' · ' + works.length + (works.length === 1 ? ' project' : ' projects');
     var title = document.getElementById('panel-title');
     title.textContent = f.titleA + ' ';
     title.textContent = (f.titleA + ' ' + f.titleB).trim();

@@ -1,0 +1,84 @@
+/* ==========================================================
+   One button style for the whole site.
+   Every button shares the same shape, height, font and size;
+   only the colour changes:
+     red     – main actions  (.pill--red, .btn-red, .btn-send)
+     dark    – strong actions on light cards (.btn-dark, .quick-ask__send)
+     outline – secondary actions (.pill--outline, .link-underline, .sheet__discuss)
+     glass   – on the dark header (.pill--glass)
+   Round icon buttons (close, arrows, menu) share one size.
+   Loaded after components.css and dialogs.css so it wins.
+   ========================================================== */
+
+.pill,
+.btn-red,
+.btn-dark,
+.btn-send,
+.quick-ask__send,
+.link-underline,
+.sheet__discuss,
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+  transform: none;
+}
+
+/* Red */
+.pill--red,
+.btn-red,
+.btn-send { background: var(--red-button); color: var(--white); }
+.pill--red:hover,
+.btn-red:hover,
+.btn-send:hover { background: var(--red-button-hover); color: var(--white); transform: none; }
+
+/* Dark */
+.btn-dark,
+.quick-ask__send { background: var(--ink); color: var(--white); }
+.btn-dark:hover,
+.quick-ask__send:hover { background: #000000; color: var(--white); }
+
+/* Outline (and form choices, which look the same until picked) */
+.pill--outline,
+.link-underline,
+.sheet__discuss,
+.chip { background: transparent; border-color: #11111140; color: var(--ink); }
+.pill--outline:hover,
+.link-underline:hover,
+.sheet__discuss:hover,
+.chip:hover { border-color: var(--ink); color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
+
+/* Glass, on the dark header */
+.pill--glass { background: #ffffff1a; color: var(--white); }
+.pill--glass:hover { background: #ffffff2e; color: var(--white); }
+
+/* Full-width buttons in forms and panels */
+.btn-send,
+.btn-dark,
+.quick-ask__send,
+.sheet__discuss { width: 100%; }
+
+/* Round icon buttons: one size */
+.btn-close,
+.btn-round,
+.menu-toggle { width: 48px; height: 48px; }
+
+/* Narrow phones: a little less side padding so the header fits */
+@media (max-width: 420px) {
+  .site-header .pill { padding: 0 16px; }
+}

@@ -23,17 +23,17 @@ App.WORKS = [
 ];
 
 App.SERVICES = {
-  design:    { num: '01 / IDENTITY', title: 'Brand & design',   titleA: 'Brand &',    titleB: 'design', desc: 'Identities, campaign artwork and graphics that make your business recognisable.', items: 'Logo design · Brand stationery · Campaign artwork' },
-  print:     { num: '02 / PRINT',    title: 'Commercial print', titleA: 'Commercial', titleB: 'print',  desc: 'Business cards, flyers, brochures, stationery and publications.',                 items: 'ID cards · Jotters · Flyers · Brochures' },
-  large:     { num: '03 / SCALE',    title: 'Large format',     titleA: 'Large',      titleB: 'format', desc: 'Banners, signage and displays with room to make an impression.',                  items: 'Banners · Roll-ups · Signage' },
-  finishing: { num: '04 / DETAIL',   title: 'Finishing',        titleA: 'Finishing',  titleB: '',       desc: 'Binding, lamination and the details that bring every piece together.',            items: 'Embossing · Binding · Lamination' }
+  design:    { num: '01 / Identity', title: 'Brand & design',   titleA: 'Brand &',    titleB: 'design', desc: 'Identities, campaign artwork and graphics that make your business recognisable.', items: 'Logo design · Brand stationery · Campaign artwork' },
+  print:     { num: '02 / Print',    title: 'Commercial print', titleA: 'Commercial', titleB: 'print',  desc: 'Business cards, flyers, brochures, stationery and publications.',                 items: 'ID cards · Jotters · Flyers · Brochures' },
+  large:     { num: '03 / Scale',    title: 'Large format',     titleA: 'Large',      titleB: 'format', desc: 'Banners, signage and displays with room to make an impression.',                  items: 'Banners · Roll-ups · Signage' },
+  finishing: { num: '04 / Detail',   title: 'Finishing',        titleA: 'Finishing',  titleB: '',       desc: 'Binding, lamination and the details that bring every piece together.',            items: 'Embossing · Binding · Lamination' }
 };
 
 /* Filters shown in the "All work" panel, in order */
 App.FILTERS = [
-  { id: 'all',       label: 'All work',         eyebrow: 'OUR WORK',      titleA: 'All',        titleB: 'work' },
-  { id: 'design',    label: 'Brand & design',   eyebrow: '01 / IDENTITY', titleA: 'Brand &',    titleB: 'design' },
-  { id: 'print',     label: 'Commercial print', eyebrow: '02 / PRINT',    titleA: 'Commercial', titleB: 'print' },
-  { id: 'large',     label: 'Large format',     eyebrow: '03 / SCALE',    titleA: 'Large',      titleB: 'format' },
-  { id: 'finishing', label: 'Finishing',        eyebrow: '04 / DETAIL',   titleA: 'Finishing',  titleB: '' }
+  { id: 'all',       label: 'All work',         eyebrow: 'Our work',      titleA: 'All',        titleB: 'work' },
+  { id: 'design',    label: 'Brand & design',   eyebrow: '01 / Identity', titleA: 'Brand &',    titleB: 'design' },
+  { id: 'print',     label: 'Commercial print', eyebrow: '02 / Print',    titleA: 'Commercial', titleB: 'print' },
+  { id: 'large',     label: 'Large format',     eyebrow: '03 / Scale',    titleA: 'Large',      titleB: 'format' },
+  { id: 'finishing', label: 'Finishing',        eyebrow: '04 / Detail',   titleA: 'Finishing',  titleB: '' }
 ];

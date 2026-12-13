@@ -22,8 +22,9 @@ css/
   variables.css     Colours, fonts, spacing (change the brand here)
   base.css          Reset and text styles
   layout.css        Header, hero, menus, page grid, sections, footer
-  components.css    Buttons, cards, services, quote form, FAQ, contact, map
+  components.css    Cards, services, quote form, FAQ, contact, map
   dialogs.css       Service pop-up with the card stack, and the "All work" panel
+  buttons.css       One button style for every button (shape, size, font, colours)
   animations.css    Animations and the reduced-motion setting
   cursor.css        White dot cursor
 js/
