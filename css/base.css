@@ -123,3 +123,8 @@ a, button, .service, .chip, .pill, summary, .stack, .contact-card, .tabs, .site-
 /* Only Regular (400) and Medium (500) are loaded: never fake a bolder weight */
 html { font-synthesis: none; }
 b, strong, h1, h2, h3, h4, h5, h6, th { font-weight: 500; }
+
+/* Smooth scrolling when a link jumps to a section, with room above it for the header */
+html { scroll-behavior: smooth; }
+section[id], [id="top"] { scroll-margin-top: 72px; }
+@media (min-width: 1200px) { section[id] { scroll-margin-top: 24px; } }

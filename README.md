@@ -31,7 +31,7 @@ css/
 js/
   data.js           Projects, services and contact details
   utils.js          Shared helpers
-  scroll.js         Calm scrolling and smooth links to sections
+  scroll.js         Smooth mouse-wheel scrolling at normal speed
   navigation.js     Phone menu, Copy number, highlighting the current section
   reveal.js         Fade-in as blocks scroll into view
   services.js       Service pop-up and swiping between projects
@@ -47,7 +47,7 @@ images/             All pictures
 - **Add a project:** add a line to `WORKS` in `js/data.js` and put the picture in `images/`.
 - **Change the phone number:** `js/data.js` (`CONTACT`) and the `tel:` / `wa.me` links in `index.html`.
 - **Add Instagram or TikTok:** replace the "Coming soon" cards in the Contact section of `index.html` with links.
-- **Scrolling speed:** `WHEEL_SPEED` and `TOUCH_SPEED` at the top of `js/scroll.js` (1 = normal).
+- **Smooth scrolling:** `js/scroll.js` (mouse wheel) and `scroll-behavior` in `css/base.css` (links to sections).
 
 ## Screen sizes
 
