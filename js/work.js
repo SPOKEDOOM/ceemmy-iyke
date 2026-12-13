@@ -18,7 +18,7 @@ App.work = (function () {
     document.getElementById('panel-eyebrow').textContent = f.eyebrow + ' · ' + works.length + (works.length === 1 ? ' PROJECT' : ' PROJECTS');
     var title = document.getElementById('panel-title');
     title.textContent = f.titleA + ' ';
-    title.appendChild(U.el('span', 'text-red', f.titleB));
+    title.textContent = (f.titleA + ' ' + f.titleB).trim();
 
     filtersBox.innerHTML = '';
     App.FILTERS.forEach(function (x) {

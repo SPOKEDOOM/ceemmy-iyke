@@ -48,7 +48,6 @@
   font-weight: 900;
   line-height: .98;
   letter-spacing: -.04em;
-  text-transform: uppercase;
 }
 .sheet__desc { color: var(--grey-700); font-size: 15px; line-height: 1.6; }
 .sheet__items { color: var(--grey-500); font-size: 13px; }
@@ -257,7 +256,6 @@
   font-weight: 900;
   line-height: .98;
   letter-spacing: -.04em;
-  text-transform: uppercase;
 }
 .panel__filters {
   display: flex;
