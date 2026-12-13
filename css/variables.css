@@ -27,8 +27,8 @@
   --card-line: #d8dfeb;
 
   /* Fonts */
-  --font-display: 'Inter Tight', Inter, system-ui, sans-serif;
-  --font-body: Inter, Arial, system-ui, sans-serif;
+  --font-display: Switzer, system-ui, sans-serif;
+  --font-body: Switzer, Arial, system-ui, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Layout */
