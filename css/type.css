@@ -1,0 +1,133 @@
+/* ==========================================================
+   Heading scale: one size per level, used everywhere.
+     H1 – the hero headline (one per page)
+     H2 – every section heading, and the "All work" panel
+     H3 – titles inside sections: the feature card, service cards,
+          the service pop-up, and the "What we believe" statement
+     H4 – 24 / 20px: FAQ questions, contact details, the About story, menu links
+     H5 – 18 / 17px: work titles, founder names, About facts
+     Body 1 – 20 / 18px: hero intro and lead text
+     Body 2 – 16px: normal text, answers, addresses, form fields
+     Body 3 – 14px: form labels, notes, opening hours, small print
+     Caption – 12px: the small mono labels and tags
+   Sizes shrink smoothly between phone and desktop.
+   Headings are written on two lines with a <br>; on very narrow
+   screens a line may still wrap.
+   Loaded after the other style files so these sizes win.
+   ========================================================== */
+
+.hero__title {                                   /* H1 */
+  font-size: clamp(36px, 11.3vw, 48px);
+  font-weight: 500;
+  line-height: .95;
+  letter-spacing: -.045em;
+}
+@media (min-width: 768px) { .hero__title { font-size: clamp(52px, 6.7vw, 96px); } }
+
+.h-medium,
+.h-large,
+.h-xlarge,
+.location__title,
+.panel__title {                                  /* H2 */
+  max-width: none;
+  font-size: clamp(34px, 4.45vw, 64px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+
+.feature__title,
+.service__title,
+.sheet__title {                                  /* H3 */
+  font-size: clamp(26px, 2.5vw, 36px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -.03em;
+}
+
+/* Space under the feature heading before its button */
+.feature__title { margin: 0 0 10px; }
+@media (min-width: 768px) { .feature__title { margin-bottom: 14px; } }
+
+/* ---------- Below H3 ---------- */
+
+.believe__text {                                 /* H3, as a statement */
+  font-size: clamp(26px, 2.5vw, 36px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.03em;
+}
+
+.faq summary,
+.contact-card__big,
+.about__story,
+.site-menu a {                                   /* H4 – 24px / 20px */
+  font-size: clamp(20px, 1.7vw, 24px);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -.02em;
+}
+
+.work-card__title,
+.stack__caption strong,
+.founder figcaption,
+.about__facts dd {                               /* H5 – 18px / 17px */
+  font-size: clamp(17px, 1.25vw, 18px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+}
+
+.hero__lead,
+.lead {                                          /* Body 1 – 20px / 18px */
+  font-size: clamp(18px, 1.4vw, 20px);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+body,
+.feature__text,
+.service__text,
+.faq details p,
+.location__address,
+.sheet__desc,
+.field input,
+.field textarea,
+.quick-ask__input,
+.stack__empty,
+.panel__empty,
+.side-nav {                                      /* Body 2 – 16px */
+  font-size: 16px;
+  line-height: 1.6;
+}
+.field input, .field textarea, .quick-ask__input { line-height: 1.4; }
+
+.field__label,
+.field__error,
+.form-note,
+.contact-card__small,
+.location__hours,
+.sheet__items,
+.stack__caption p,
+.stack__hint,
+.stack-nav,
+.panel__count,
+.map__label {                                    /* Body 3 – 14px */
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.mono,
+.kicker,
+.service__num,
+.sheet__num,
+.work-card__tag,
+.work-card__client,
+.work-card__by,
+.founder figcaption .mono,
+.footer__bottom,
+.map__badge {                                    /* Caption – 12px */
+  font-size: 12px;
+  line-height: 1.4;
+}
+.map__label, .map__badge { font-weight: 500; }   /* only Regular and Medium are loaded */

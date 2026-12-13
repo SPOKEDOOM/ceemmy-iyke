@@ -5,6 +5,7 @@
      red     – main actions  (.pill--red, .btn-red, .btn-send)
      dark    – strong actions on light cards (.btn-dark, .quick-ask__send)
      outline – secondary actions (.pill--outline, .link-underline, .sheet__discuss)
+     grey    – form choices and filters (.chip), black once picked
      glass   – on the dark header (.pill--glass)
    Round icon buttons (close, arrows, menu) share one size.
    Loaded after components.css and dialogs.css so it wins.
@@ -55,12 +56,14 @@
 /* Outline (and form choices, which look the same until picked) */
 .pill--outline,
 .link-underline,
-.sheet__discuss,
-.chip { background: transparent; border-color: #11111140; color: var(--ink); }
+.sheet__discuss { background: transparent; border-color: #11111140; color: var(--ink); }
 .pill--outline:hover,
 .link-underline:hover,
-.sheet__discuss:hover,
-.chip:hover { border-color: var(--ink); color: var(--ink); }
+.sheet__discuss:hover { border-color: var(--ink); color: var(--ink); }
+
+/* Form choices: light grey fill, no border, black once picked */
+.chip { background: #F2F2F2; border-color: transparent; color: var(--ink); }
+.chip:hover { background: #E6E6E6; border-color: transparent; color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
 
 /* Glass, on the dark header */

@@ -267,6 +267,7 @@
 }
 .panel__filters::-webkit-scrollbar { display: none; }
 .panel__filters .chip { flex: none; white-space: nowrap; }
+.panel__filters .chip:not([aria-pressed="true"]) { background: var(--white); }
 
 .panel__grid {
   display: grid;

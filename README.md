@@ -24,6 +24,7 @@ css/
   layout.css        Header, hero, menus, page grid, sections, footer
   components.css    Cards, services, quote form, FAQ, contact, map
   dialogs.css       Service pop-up with the card stack, and the "All work" panel
+  type.css          Text sizes: H1 to H5, Body 1 to 3, Caption
   buttons.css       One button style for every button (shape, size, font, colours)
   animations.css    Animations and the reduced-motion setting
   cursor.css        White dot cursor
