@@ -71,7 +71,6 @@ a, button, .service, .chip, .pill, summary, .stack, .contact-card, .tabs, .site-
   font-size: 12px;
   font-weight: 400;
   letter-spacing: .06em;
-  text-transform: uppercase;
 }
 
 .eyebrow { margin: 0 0 clamp(14px, 3vw, 26px); color: var(--grey-600); }
@@ -83,7 +82,6 @@ a, button, .service, .chip, .pill, summary, .stack, .contact-card, .tabs, .site-
   font-weight: 500;
   letter-spacing: 2px;
   line-height: 1.5;
-  text-transform: uppercase;
 }
 
 .text-red { color: var(--red); }
